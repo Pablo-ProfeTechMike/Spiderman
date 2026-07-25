@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Spiderman-Animación</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Ruslan+Display&display=swap"
+      rel="stylesheet"
+    />
+     <link rel="icon" href="https://wallpapers.com/images/hd/spider-man-computer-aauzkcce8iezj1r8.jpg">
+    <style>
+      * {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+html,
+body {
+  font-family: "Ruslan Display", cursive;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  margin: 0;
+   background-image: url('https://img.magnific.com/vector-gratis/fondo-ciudad-comic-gradient_52683-156228.jpg?semt=ais_hybrid&w=740&q=80'); 
+            
+            /* Prevents the image from repeating like a tile grid */
+            background-repeat: no-repeat; 
+            
+            /* Centers the image horizontally and vertically */
+            background-position: center; 
+            
+            /* Scales the image to cover the entire viewport beautifully */
+            background-size: cover; 
+            
+            /* Optional: Keeps background fixed in place while scrolling */
+            background-attachment: fixed; 
+
+}
+
+img {
+  max-width: 100%;
+}
+
+h1 {
+  font-size: 52px;
+  text-align: center;
+  color: yellow;
+  text-shadow: 1px 1px 0 black;
+  margin: 0px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container .spiderman {
+  width: 300px;
+  vertical-align: top;
+  margin-top: -60px;
+  animation-name: animar;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+.shadow {
+  width: 200px;
+  height: 20px;
+  margin: 20px 0;
+  margin-left: 20px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 50%;
+  animation: sombra 2s alternate infinite;
+}
+
+@keyframes animar {
+  from {
+    transform: translateY(-100px);
+  }
+
+  to {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes sombra {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(0.6);
+    opacity: 0.2;
+  }
+}
+
+    </style>
+  </head>
+  <body>
+    <h1>Spider Man</h1>
+
+    <div class="container">
+      <img class="spiderman" src="https://i.ibb.co/XDFkXMx/spiderman-colgado.png" alt="" />
+      <div class="shadow"></div>
+    </div>
+  </body>
+</html>
